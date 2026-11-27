@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ㅋㅋキーボード / ㅋㅋ키보드</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ghtnql.github.io/kkkeyboard/jp/">
+<link rel="alternate" hreflang="ja" href="https://ghtnql.github.io/kkkeyboard/jp/">
+<link rel="alternate" hreflang="ko" href="https://ghtnql.github.io/kkkeyboard/kr/">
+<link rel="icon" href="assets/icon.jpg">
+<style>
+  html,body{margin:0;height:100%}
+  body{display:flex;align-items:center;justify-content:center;background:#fbf8f2;color:#1b1b18;
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Apple SD Gothic Neo",sans-serif;
+    text-align:center;line-height:1.7}
+  .box{padding:24px}
+  img{width:72px;height:72px;border-radius:18px}
+  h1{font-size:20px;margin:14px 0 4px}
+  p{margin:0;color:#5f635c;font-size:14px}
+  .links{margin-top:14px;font-size:15px}
+  a{color:#0e5c4a;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+  <div class="box">
+    <img src="assets/icon.jpg" alt="">
+    <h1>ㅋㅋキーボード</h1>
+    <p>お使いの言語のページへ移動します。</p>
+    <p class="links"><a href="jp/">日本語</a> ・ <a href="kr/">한국어</a></p>
+  </div>
+<script>
+(function () {
+  var lang = (navigator.language || navigator.userLanguage || "ja").toLowerCase();
+  location.replace(lang.indexOf("ko") === 0 ? "kr/" : "jp/");
+})();
+</script>
+</body>
+</html>

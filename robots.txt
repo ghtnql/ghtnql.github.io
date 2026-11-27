@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ghtnql.github.io/kkkeyboard/sitemap.xml
